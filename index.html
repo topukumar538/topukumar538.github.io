@@ -52,6 +52,17 @@ section{padding-top:2.5rem}h2{font-family:"IBM Plex Serif",Georgia,serif;font-we
 </article>
 
 <article class="project">
+<h3>Private Search — privacy-focused metasearch engine</h3>
+<p class="stack">Python · FastAPI · Redis · Pydantic · Docker · GitHub Actions · Locust</p>
+<p class="summary">A metasearch engine that asks Tavily, Wikipedia, and Stack Overflow on the user's behalf, so the providers see the question but never who asked it. <a href="https://private-search.onrender.com">Try it live</a> · <a href="https://github.com/topukumar538/private-search">Code</a></p>
+<ul>
+<li><strong>Load testing:</strong> Supported about 1,000 concurrent users with p95 latency under 2 s in Locust tests with simulated providers, by querying all sources in parallel with per-source timeouts.</li>
+<li><strong>Caching and resilience:</strong> A Redis cache served about 30% of searches when queries repeated, and a per-source circuit breaker skips a failing provider instead of slowing every search.</li>
+<li><strong>Privacy and testing:</strong> Logs no search queries or IP addresses and rate-limits visitors by an HMAC-hashed IP kept only in memory. 224 Pytest tests, including checks that no identifying headers reach a provider, run in GitHub Actions before deployment.</li>
+</ul>
+</article>
+
+<article class="project">
 <h3>ContentPlatform — personalized content feed</h3>
 <p class="stack">Python · FastAPI · PostgreSQL · SQLAlchemy 2.0 · APScheduler · Docker · Pytest · Locust</p>
 <p class="summary">A personalized feed combining preference-based ranking, softmax exploration, and fresh content, with interaction decay and category limits to keep recommendations varied.</p>
@@ -72,8 +83,8 @@ section{padding-top:2.5rem}h2{font-family:"IBM Plex Serif",Georgia,serif;font-we
 <dl class="skills">
 <dt>Languages</dt><dd>Python, C++, C, SQL</dd>
 <dt>AI and retrieval</dt><dd>LangChain, LangGraph, RAG, FAISS vector search, SentenceTransformers, embeddings, LLM integration</dd>
-<dt>Backend and databases</dt><dd>FastAPI, SQLAlchemy 2.0, Pydantic, PostgreSQL, REST APIs, JWT authentication, APScheduler, Server-Sent Events</dd>
-<dt>Cloud and infrastructure</dt><dd>Docker, Docker Compose, GitHub Actions, Hugging Face Spaces, Neon managed PostgreSQL</dd>
+<dt>Backend and databases</dt><dd>FastAPI, SQLAlchemy 2.0, Pydantic, PostgreSQL, Redis, REST APIs, JWT authentication, Server-Sent Events</dd>
+<dt>Cloud and infrastructure</dt><dd>Docker, Docker Compose, GitHub Actions, Render</dd>
 <dt>Development and testing</dt><dd>Git, GitHub, Pytest, Locust</dd>
 </dl>
 </section>
@@ -90,7 +101,7 @@ section{padding-top:2.5rem}h2{font-family:"IBM Plex Serif",Georgia,serif;font-we
 <p>Solved 400+ data structures and algorithms problems across LeetCode and other platforms, covering arrays, trees, graphs, binary search, and dynamic programming.</p>
 <p>Currently strengthening backend reliability, database performance, and automated testing while exploring open-source work in Python and applied AI.</p>
 </section>
-<footer class="closing">Open to Summer 2027 software engineering internships and open-source collaboration. Reach me at <a href="mailto:topukumar538@gmail.com">topukumar538@gmail.com</a>.</footer>
+<footer class="closing">Reach me at <a href="mailto:topukumar538@gmail.com">topukumar538@gmail.com</a>.</footer>
 </main>
 </body>
 </html>
