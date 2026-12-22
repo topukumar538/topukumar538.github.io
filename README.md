@@ -16,7 +16,6 @@ I am pursuing a **B.Sc. in Electrical & Computer Engineering** at **Rajshahi Uni
 - Building projects that connect APIs, databases, retrieval, and multi-step LLM workflows.
 - Practicing data structures and algorithms, with 400+ problems solved across LeetCode and other platforms.
 - Interested in open-source contributions involving Python, developer tools, and AI-powered software.
-- Seeking software engineering internship opportunities for 2027.
 
 ## Featured Projects
 
@@ -47,6 +46,16 @@ OpsIQ is a session-based AI assistant with three modes: general chat, document q
 #### Testing
 
 Includes **19 tests checking expected concepts in synthetic scenarios based on published GitLab, Cloudflare, and AWS postmortems**. These checks exercise incident-analysis behavior; they do not establish accuracy on unseen production incidents.
+
+### Private Search — Privacy-Focused Metasearch Engine
+
+`Python` `FastAPI` `Redis` `Pydantic` `Docker` `GitHub Actions` `Locust`
+
+Private Search asks Tavily, Wikipedia, and Stack Overflow on the user's behalf, so the providers see the question but never who asked it. Results from all sources are merged, deduplicated, and ranked into one list. [Try it live](https://private-search.onrender.com) · [Code](https://github.com/topukumar538/private-search)
+
+- **Load testing:** Supported about 1,000 concurrent users with p95 latency under 2 s in Locust tests with simulated providers, by querying all sources in parallel with per-source timeouts.
+- **Caching and resilience:** A Redis cache served about 30% of searches when queries repeated, and a per-source circuit breaker skips a failing provider instead of slowing every search.
+- **Privacy and testing:** Logs no search queries or IP addresses and rate-limits visitors by an HMAC-hashed IP kept only in memory. 224 Pytest tests, including checks that no identifying headers reach a provider, run in GitHub Actions before deployment.
 
 ### ContentPlatform — Personalized Content Feed
 
@@ -83,10 +92,10 @@ Tested with Locust from **10 to 500 concurrent users**. In the reported test set
 | Area | Technologies |
 | --- | --- |
 | Languages | Python, C++, C, SQL |
-| Backend | FastAPI, REST APIs, Pydantic, JWT authentication, APScheduler, Server-Sent Events |
-| Databases | PostgreSQL, SQLAlchemy 2.0, Neon |
+| Backend | FastAPI, REST APIs, Pydantic, JWT authentication, Server-Sent Events |
+| Databases | PostgreSQL, SQLAlchemy 2.0, Redis |
 | AI & retrieval | LangChain, LangGraph, RAG, FAISS vector search, SentenceTransformers, embeddings, LLM integration |
-| Infrastructure | Docker, Docker Compose, GitHub Actions, Hugging Face Spaces |
+| Infrastructure | Docker, Docker Compose, GitHub Actions, Render |
 | Testing & development | Pytest, Locust, Git, GitHub |
 
 ## Current Focus
@@ -112,7 +121,7 @@ Relevant coursework: Data Structures & Algorithms, Object-Oriented Programming, 
 
 ## Contact
 
-I am interested in software engineering internships and open-source collaboration, especially in backend development and AI-powered applications.
+Feel free to reach out about backend development, AI-powered applications, or open-source collaboration.
 
 - **Email:** [topukumar538@gmail.com](mailto:topukumar538@gmail.com)
 - **LinkedIn:** [topu-kumar-mondol](https://linkedin.com/in/topu-kumar-mondol)
